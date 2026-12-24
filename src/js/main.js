@@ -39,6 +39,18 @@ if (!calm.matches) {
   }
 }
 
+// Each service links to the project or job behind it. Show that at once, so the page
+// scrolls to its final place, and open it if it is a job.
+{
+  const show = hash => {
+    const target = document.getElementById(hash.slice(1));
+    if (target?.matches('details')) target.open = true;
+    target?.closest('.below')?.classList.remove('below', 'rise');
+  };
+  for (const a of document.querySelectorAll('.offer a')) a.addEventListener('click', () => show(a.hash));
+  show(location.hash);
+}
+
 // Hospital screens: buttons move the reel, and swiping the reel moves the buttons.
 {
   const tour = document.getElementById('tour');

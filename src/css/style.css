@@ -96,10 +96,23 @@ h1 span { display: block; }
 .scene { display: grid; place-items: center; aspect-ratio: 1; border-radius: 28px; background: linear-gradient(160deg, var(--pale), #a9c1fa); overflow: hidden; }
 .scene img { width: 78%; border-radius: 50%; box-shadow: 0 0 0 8px #fff, 0 0 0 40px rgb(255 255 255 / .38), 0 0 0 78px rgb(255 255 255 / .26), 0 0 0 122px rgb(255 255 255 / .2); }
 
-.facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 24px 40px; padding-block: 26px; border-block: 1px solid var(--line); }
+.facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 24px 40px; padding-block: 26px 72px; border-top: 1px solid var(--line); }
 .facts > div { max-width: 250px; }
 .facts dt { color: var(--soft); font-size: 15px; }
 .facts dd { font-weight: 600; line-height: 1.4; text-wrap: balance; }
+
+/* Services */
+.offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.offer { display: flex; flex-direction: column; align-items: flex-start; padding: 32px 32px 18px; border-radius: 24px; background: #fff; box-shadow: 0 1px 2px rgb(12 30 90 / .06); transition: box-shadow .3s; }
+.offer:hover { box-shadow: 0 24px 48px -28px rgb(12 30 90 / .35); }
+.offer .glyph { width: 56px; height: 56px; padding: 14px; border-radius: 16px; background: var(--blue); stroke: #fff; stroke-width: 1.8; }
+.offer h3 { margin: 24px 0 10px; font-size: 24px; letter-spacing: -.025em; }
+.offer p { color: var(--soft); }
+.offer ul { display: grid; gap: 8px; margin: 20px 0 16px; font-size: 16px; }
+.offer ul li { position: relative; padding-left: 26px; line-height: 1.45; }
+.offer ul li::before { content: ""; position: absolute; left: 5px; top: 4px; width: 6px; height: 11px; border: solid var(--blue); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.offer .go { margin-top: auto; }
+.offer .go:hover .arrow { transform: translateY(3px); }
 
 /* Work */
 #work h2 { margin-bottom: 40px; }
@@ -246,6 +259,8 @@ footer { padding-block: 104px 24px; }
 
   .below { opacity: 0; transform: translateY(28px); }
   .rise { transition: opacity .7s var(--ease), transform .7s var(--ease); }
+  .card:target, details:target { animation: spot 2s .4s var(--ease) backwards; }
+  @keyframes spot { from { box-shadow: 0 0 0 5px #8ca8f2; } }
   .fly .tiles li { animation: pop .55s var(--ease) backwards; }
   .fly .tiles li:nth-child(2) { animation-delay: .06s; }
   .fly .tiles li:nth-child(3) { animation-delay: .12s; }
@@ -267,6 +282,9 @@ footer { padding-block: 104px 24px; }
 /* Tablet */
 @media (max-width: 1180px) {
   .n5, .n6 { --n: 3; }
+}
+@media (max-width: 1080px) {
+  .offers { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 900px) {
   .n4 { --n: 2; }
@@ -305,7 +323,9 @@ footer { padding-block: 104px 24px; }
   .lead { font-size: 18px; margin: 14px 0 20px; }
   .hero .btn { flex: 1; padding: 0 12px; }
 
-  .facts { gap: 18px 24px; padding-block: 22px; }
+  .facts { gap: 18px 24px; padding-block: 22px 44px; }
+  .offers { gap: 12px; }
+  .offer { padding: 22px 22px 10px; border-radius: 20px; }
   .facts dd { font-size: 16px; }
 
   #work h2 { margin-bottom: 22px; }
@@ -359,6 +379,13 @@ footer { padding-block: 104px 24px; }
   .scene img { width: 230px; box-shadow: 0 0 0 5px #fff, 0 0 0 24px rgb(255 255 255 / .38), 0 0 0 46px rgb(255 255 255 / .26), 0 0 0 72px rgb(255 255 255 / .2); }
   h1 { font-size: clamp(46px, 14vw, 76px); }
   .w4, .w6, .w4:nth-child(5) { grid-column: span 12; }
+  .offers { grid-template-columns: 1fr; }
+  .offer { display: grid; grid-template-columns: 44px 1fr; gap: 0 14px; }
+  .offer .glyph { width: 44px; height: 44px; padding: 10px; border-radius: 13px; stroke-width: 2; }
+  .offer h3 { align-self: center; margin: 0; font-size: 21px; }
+  .offer > :not(.glyph, h3) { grid-column: 1 / 3; }
+  .offer p { margin: 12px 0 2px; font-size: 16px; }
+  .offer ul { display: none; }
 }
 @media (max-width: 560px) {
   .n7 { --n: 3; }
@@ -376,7 +403,9 @@ footer { padding-block: 104px 24px; }
   .below { opacity: 1; transform: none; }
   .hero, .split, .big { display: block; }
   .skill { padding: 8px 0; background: none; color: var(--ink); }
-  .tiles, .art { display: none; }
+  .tiles, .art, .offer .glyph, .offer .go { display: none; }
+  .offers { display: block; }
+  .offer { padding: 8px 0; box-shadow: none; break-inside: avoid; }
   .band, footer { padding-block: 18px; }
   .minor { display: block; width: auto; margin: 0; }
   .card, .end, .tint { background: none; color: var(--ink); }
