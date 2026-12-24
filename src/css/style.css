@@ -91,7 +91,8 @@ nav a[aria-current] { color: var(--blue); }
 .role { color: var(--blue); font-weight: 600; font-size: 20px; margin-bottom: 14px; }
 h1 { font-size: clamp(58px, 8vw, 104px); line-height: .96; letter-spacing: -.055em; }
 h1 span { display: block; }
-.lead { font-size: 21px; color: var(--soft); max-width: 27em; margin: 26px 0 32px; }
+.lead { font-size: 20px; color: var(--soft); max-width: 29em; margin: 28px 0 32px; }
+.lead strong { display: block; margin-bottom: 8px; color: var(--ink); font-size: 1.25em; font-weight: 600; line-height: 1.3; letter-spacing: -.02em; text-wrap: balance; }
 .scene { display: grid; place-items: center; aspect-ratio: 1; border-radius: 28px; background: linear-gradient(160deg, var(--pale), #a9c1fa); overflow: hidden; }
 .scene img { width: 78%; border-radius: 50%; box-shadow: 0 0 0 8px #fff, 0 0 0 40px rgb(255 255 255 / .38), 0 0 0 78px rgb(255 255 255 / .26), 0 0 0 122px rgb(255 255 255 / .2); }
 
@@ -351,10 +352,12 @@ footer { padding-block: 104px 24px; }
 }
 /* Portrait above the words */
 @media (max-width: 679px) {
-  .hero { display: flex; flex-direction: column; align-items: stretch; gap: 20px; padding-block: 0 36px; }
-  .scene { order: -1; aspect-ratio: auto; height: 264px; border-radius: 22px; }
-  .scene img { width: 236px; box-shadow: 0 0 0 5px #fff, 0 0 0 24px rgb(255 255 255 / .38), 0 0 0 46px rgb(255 255 255 / .26), 0 0 0 72px rgb(255 255 255 / .2); }
-  h1 { font-size: clamp(46px, 14.4vw, 76px); }
+  .hero { display: flex; flex-direction: column; align-items: stretch; gap: 16px; padding-block: 0 36px; }
+  .lead { margin: 12px 0 16px; font-size: 17px; line-height: 1.5; }
+  .lead strong { display: inline; font-size: 1em; letter-spacing: 0; }
+  .scene { order: -1; aspect-ratio: auto; height: 256px; border-radius: 22px; }
+  .scene img { width: 230px; box-shadow: 0 0 0 5px #fff, 0 0 0 24px rgb(255 255 255 / .38), 0 0 0 46px rgb(255 255 255 / .26), 0 0 0 72px rgb(255 255 255 / .2); }
+  h1 { font-size: clamp(46px, 14vw, 76px); }
   .w4, .w6, .w4:nth-child(5) { grid-column: span 12; }
 }
 @media (max-width: 560px) {
