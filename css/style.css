@@ -200,7 +200,7 @@ h1 { font-size: clamp(44px, 7.6vw, 104px); line-height: .96; letter-spacing: -.0
 /* Contact */
 footer .lead { color: var(--shell); margin-top: 14px; }
 .mail { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; margin-top: 32px; }
-.mail a { font-size: clamp(25px, 5vw, 60px); font-weight: 600; font-stretch: 112%; letter-spacing: -.03em; line-height: 1.1; text-decoration-color: var(--coral); text-decoration-thickness: 3px; }
+.mail a { font-size: clamp(22px, 5vw, 60px); font-weight: 600; font-stretch: 112%; letter-spacing: -.03em; line-height: 1.1; text-decoration-color: var(--coral); text-decoration-thickness: 3px; }
 .links { display: flex; flex-wrap: wrap; gap: 6px 32px; margin-top: 40px; color: var(--shell); }
 .links li { display: flex; align-items: center; min-height: 44px; }
 .links a { padding-block: 10px; color: #fff; }
