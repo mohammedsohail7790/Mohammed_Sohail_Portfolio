@@ -2,11 +2,11 @@
 
 Personal portfolio site in plain HTML, CSS and JavaScript. No framework and no third-party requests.
 
-## Deploy on Vercel
+## Live site
 
-1. Go to <https://vercel.com/new> and import this repository.
-2. Leave every setting as it is. `vercel.json` already sets the build command, the output folder and the security headers.
-3. Select **Deploy**.
+<https://mohammedsohail-ai.vercel.app>
+
+Vercel builds and publishes every push to this branch automatically. `vercel.json` sets the build command, the output folder and the security headers, so the project needs no other settings.
 
 The build fills in the site's address for link previews and search engines from Vercel's own settings, including a custom domain once you add one. Redeploy after adding a domain. To override it, set a `SITE_URL` environment variable, such as `https://example.com`.
 
