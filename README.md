@@ -22,10 +22,10 @@ npx serve dist
 | To change | Edit |
 | --- | --- |
 | Text, projects, jobs, links | `src/index.html` |
-| Colours (the `:root` blocks) and layout | `src/css/style.css` |
-| The example call in the hero | `lines` and `captured` in `src/js/main.js`, and the matching record in `src/index.html` |
+| Colours (the `:root` block) and layout | `src/css/style.css` |
+| The example call beside the portrait | `.chat` in `src/index.html` |
 | The CV behind the Download CV buttons | `src/Mohammed_Sohail_CV.pdf` (keep the file name) |
 | Portrait, product screens and link-preview image | `src/img/` |
 | Security headers and caching | `vercel.json` |
 
-The typeface is [Mona Sans](https://github.com/github/mona-sans), used under the SIL Open Font License (`src/fonts/OFL.txt`).
+The typeface is [Geist](https://github.com/vercel/geist-font), used under the SIL Open Font License (`src/fonts/OFL.txt`).
