@@ -6,14 +6,18 @@
 <title>Mohammed Sohail, Senior AI Engineer</title>
 <meta name="description" content="Mohammed Sohail is a senior AI engineer in Dubai who builds voice agents, retrieval systems and agentic workflows, and the Python backends behind them.">
 <meta name="theme-color" content="#43101f">
-<link rel="canonical" href="https://mohammedsohail7790.github.io/Mohammed_Sohail_Portfolio/">
+<link rel="canonical" href="{{SITE_URL}}/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Mohammed Sohail, Senior AI Engineer">
 <meta property="og:description" content="Voice agents, retrieval systems and agentic workflows, and the Python backends behind them. Dubai, UAE.">
-<meta property="og:url" content="https://mohammedsohail7790.github.io/Mohammed_Sohail_Portfolio/">
-<meta property="og:image" content="https://mohammedsohail7790.github.io/Mohammed_Sohail_Portfolio/img/share.png">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta property="og:image" content="{{SITE_URL}}/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohammed Sohail, senior AI engineer at Irisstar Technologies, Dubai">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
@@ -36,21 +40,37 @@
 <body>
 <a class="skip" href="#work">Skip to selected work</a>
 
-<div class="hero field">
-  <header class="wrap top">
-    <a class="name" href="#top" id="top">Mohammed Sohail</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="name" href="#top">Mohammed Sohail</a>
     <nav aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#learning">Learning</a>
+      <a href="#learning">Education</a>
       <a href="#contact">Contact</a>
     </nav>
-  </header>
+    <a class="btn small" href="mailto:md.sohail.8618@gmail.com">Email me</a>
+    <button type="button" class="btn small quiet" id="open" aria-haspopup="dialog">Menu</button>
+  </div>
+</header>
 
+<dialog id="menu" aria-label="Menu">
+  <button type="button" class="btn small quiet" id="shut">Close</button>
+  <ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#learning">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <p><a class="btn" href="mailto:md.sohail.8618@gmail.com">Email me</a> <a class="btn quiet" href="Mohammed_Sohail_CV.pdf" download>Download CV</a></p>
+</dialog>
+
+<div class="hero field" id="top">
   <section class="wrap intro" aria-labelledby="who">
-    <div>
-      <h1 id="who">Mohammed Sohail</h1>
+    <div class="words">
+      <h1 id="who"><span>Mohammed</span> <span>Sohail</span></h1>
       <p class="role">Senior AI engineer at Irisstar Technologies, Dubai</p>
       <p class="lead">I build voice agents, retrieval systems and agentic workflows, and the Python backends that keep them reliable once real customers and staff depend on them.</p>
       <p class="actions">
@@ -60,7 +80,7 @@
         <a href="https://github.com/mohammedsohail7790">GitHub</a></span>
       </p>
     </div>
-    <img class="portrait" src="img/portrait.jpg" width="416" height="498" alt="Portrait of Mohammed Sohail in a dark suit and tie">
+    <div class="portrait"><img src="img/portrait.webp" srcset="img/portrait-480.webp 480w, img/portrait.webp 832w" sizes="(max-width: 640px) 85vw, 400px" width="832" height="972" alt="Portrait of Mohammed Sohail in a dark suit and tie" fetchpriority="high"></div>
   </section>
 
   <section class="call" id="call" aria-label="Example call handled by a voice agent">
@@ -94,17 +114,35 @@
 </div>
 
 <main>
-<section class="wrap band" id="work">
-  <div class="open">
-    <h2>Selected work</h2>
-    <p>AI and workflow platforms across voice, healthcare, aviation and executive operations. Four in detail, then seven more.</p>
-  </div>
+<section class="wrap band about" aria-label="About">
+  <p class="big">I work across the whole of an AI product: the prompts and context, the retrieval and tools around the model, and the backend, integrations and access control that make it fit for production.</p>
+  <dl class="facts">
+    <div><dt>Now</dt><dd>Irisstar Technologies</dd></div>
+    <div><dt>Before</dt><dd>Call IQ Labs, ISAN Data Systems, Rakuten India</dd></div>
+    <div><dt>Based in</dt><dd>Dubai, UAE</dd></div>
+    <div><dt>Speaks</dt><dd>English, Hindi, Urdu, Kannada</dd></div>
+  </dl>
+</section>
 
-  <div class="cases">
-    <article class="case wide">
-      <div class="pic blush flow">
+<section class="wrap band" id="work">
+  <h2>Selected work</h2>
+
+  <article class="case">
+    <div class="stage phone">
+      <img class="app" src="img/calliq-app.webp" width="1386" height="722" alt="Call IQ settings where a business sets its agent’s name, greeting, tone and instructions" loading="lazy">
+      <img class="card" src="img/calliq-call.webp" width="640" height="1088" alt="A caller reports a burst pipe and Call IQ marks it as an emergency and alerts the on-call technician" loading="lazy">
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Call IQ</h3>
+        <p class="kind">Multi-tenant AI voice receptionist</p>
+        <p>Answers inbound calls, qualifies leads, books appointments and picks out emergencies. I architected and developed the platform: the real-time voice pipeline, the FastAPI services behind it and the structured extraction that runs after every call.</p>
+        <p class="stack">Python, FastAPI, OpenAI, Vapi, Twilio, Deepgram, ElevenLabs, PostgreSQL, Redis, Docker, WebSockets</p>
+        <p><a class="go" href="https://calliqlabs.com/">Visit calliqlabs.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></p>
+      </div>
+      <div class="flow">
         <div>
-          <p class="stage">During the call</p>
+          <h4>During the call</h4>
           <ol>
             <li><b>Phone line</b>Telephony and live audio over WebSockets</li>
             <li><b>Speech recognition</b>The caller’s words, as they speak</li>
@@ -113,7 +151,7 @@
           </ol>
         </div>
         <div>
-          <p class="stage">After the call</p>
+          <h4>After the call</h4>
           <ol>
             <li><b>Extraction</b>Details, issue category, priority, emergency flag</li>
             <li><b>Write-up</b>Transcript, recording and summary in the dashboard</li>
@@ -121,21 +159,44 @@
           </ol>
         </div>
       </div>
-      <div class="txt">
-        <div>
-          <h3>Call IQ</h3>
-          <p class="kind">Multi-tenant AI voice receptionist</p>
-        </div>
-        <div>
-          <p>Answers inbound calls, qualifies leads, books appointments and picks out emergencies. I architected and developed the platform: the real-time voice pipeline, the FastAPI services behind it and the structured extraction that runs after every call.</p>
-          <p class="stack">Python, FastAPI, OpenAI, Vapi, Twilio, Deepgram, ElevenLabs, PostgreSQL, Redis, Docker, WebSockets</p>
-          <p><a class="go" href="https://calliqlabs.com/">Visit calliqlabs.com</a></p>
-        </div>
-      </div>
-    </article>
+    </div>
+  </article>
 
+  <article class="case">
+    <div class="stage tour" id="tour">
+      <div class="tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true">Dashboard</button><button type="button" aria-pressed="false">Emergency</button><button type="button" aria-pressed="false">Bed board</button><button type="button" aria-pressed="false">Theatre</button><button type="button" aria-pressed="false">Laboratory</button><button type="button" aria-pressed="false">Pharmacy</button><button type="button" aria-pressed="false">Billing</button><button type="button" aria-pressed="false" lang=ar>العربية</button></div>
+      <div class="reel" tabindex="0" role="region" aria-label="IST Health screens, scroll sideways">
+            <img src="img/ist-dashboard.webp" srcset="img/ist-dashboard-1200.webp 1200w, img/ist-dashboard.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Hospital dashboard with patients, queue, emergency, beds and items needing attention" loading="lazy">
+            <img src="img/ist-emergency.webp" srcset="img/ist-emergency-1200.webp 1200w, img/ist-emergency.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Emergency department board with patients in triage, treatment and observation" loading="lazy">
+            <img src="img/ist-beds.webp" srcset="img/ist-beds-1200.webp 1200w, img/ist-beds.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Live bed board for a general ward" loading="lazy">
+            <img src="img/ist-theatre.webp" srcset="img/ist-theatre-1200.webp 1200w, img/ist-theatre.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Pre-operative checklist for a knee arthroscopy" loading="lazy">
+            <img src="img/ist-lab.webp" srcset="img/ist-lab-1200.webp 1200w, img/ist-lab.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Laboratory queue with samples to collect" loading="lazy">
+            <img src="img/ist-pharmacy.webp" srcset="img/ist-pharmacy-1200.webp 1200w, img/ist-pharmacy.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Pharmacy dispensing queue with stock levels" loading="lazy">
+            <img src="img/ist-billing.webp" srcset="img/ist-billing-1200.webp 1200w, img/ist-billing.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="Billing and cash office with invoices" loading="lazy">
+            <img src="img/ist-dashboard-ar.webp" srcset="img/ist-dashboard-ar-1200.webp 1200w, img/ist-dashboard-ar.webp 2400w" sizes="(max-width: 720px) 170vw, min(1100px, 88vw)" width="2400" height="1440" alt="The same hospital dashboard in Arabic, laid out right to left" loading="lazy" class=rtl>
+      </div>
+    </div>
+    <p class="cap">Screens show a sample hospital, not real patients.</p>
+    <div class="cols">
+      <div>
+        <h3>Hospital Management System</h3>
+        <p class="kind">IST Health, built for hospitals and clinics in Qatar</p>
+        <p>Connects outpatient, emergency, inpatient, nursing, theatre, laboratory, radiology, blood bank, pharmacy, billing and insurance through a unified patient record, with workflows specific to each department.</p>
+        <p class="stack">Hospital information systems, clinical workflows, RBAC, audit logging, billing, integrations</p>
+        <p><a class="go" href="https://ist.irisstar.tech/">Visit ist.irisstar.tech<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></p>
+      </div>
+      <dl class="points">
+        <div><dt>Role-based access</dt><dd>Each role sees and does only what it should.</dd></div>
+        <div><dt>Audit trails</dt><dd>A record of who did what, and when.</dd></div>
+        <div><dt>Signed-record controls</dt><dd>Signed clinical records are protected from later change.</dd></div>
+        <div><dt>English and Arabic</dt><dd>Both languages, with right-to-left layout.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <div class="two">
     <article class="case">
-      <div class="pic field">
+      <div class="stage draw">
         <svg viewBox="16 0 440 320" role="img" aria-label="Company knowledge, external information and internal workflows feed a company graph, which leads to evidence, reasoning and approval">
           <g fill="none" stroke="#b9727f" stroke-width="1.5">
             <path d="M150 62C190 62 196 100 222 113M150 160H200M150 258C186 258 188 220 216 207"/>
@@ -154,16 +215,13 @@
           </g>
         </svg>
       </div>
-      <div class="txt">
-        <h3>Klaros AI</h3>
-        <p class="kind">Executive operating system</p>
-        <p>Connects organisational knowledge, external information and internal workflows for the people running a company. The engineering spans the company graph, RAG pipelines, evidence extraction and workflows that wait for human approval.</p>
-        <p class="stack">Python, LLMs, RAG, embeddings, vector search, backend APIs</p>
-      </div>
+      <h3>Klaros AI</h3>
+      <p class="kind">Executive operating system</p>
+      <p>Connects organisational knowledge, external information and internal workflows for the people running a company. The engineering spans the company graph, RAG pipelines, evidence extraction and workflows that wait for human approval.</p>
+      <p class="stack">Python, LLMs, RAG, embeddings, vector search, backend APIs</p>
     </article>
-
     <article class="case">
-      <div class="pic sky">
+      <div class="stage draw">
         <svg viewBox="0 0 440 320" role="img" aria-label="A flight path from queue to clinical handoff to incident handling, above a ground layer of governance and authentication">
           <defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f2f3f"/><stop offset=".55" stop-color="#e8674f"/><stop offset=".85" stop-color="#ffc0a3"/></linearGradient></defs>
           <rect width="440" height="320" fill="url(#dusk)"/>
@@ -182,59 +240,59 @@
           </g>
         </svg>
       </div>
-      <div class="txt">
-        <h3>Aviation Tele Triage</h3>
-        <p class="kind">Clinical workflow platform</p>
-        <p>Remote medical triage built around aviation. Authenticated API workflows cover the queue, clinical handoff, incident handling and governance, alongside runtime configuration and security verification.</p>
-        <p class="stack">Google Cloud Run, API integration, authentication, security validation</p>
-        <p><a class="go" href="https://aviation.irisstar.tech/">Visit aviation.irisstar.tech</a></p>
-      </div>
-    </article>
-
-    <article class="case wide">
-      <div class="pic blush ward">
-        <ul><li>Outpatient</li><li>Emergency</li><li>Inpatient</li><li>Nursing</li><li>Theatre</li><li>Laboratory</li></ul>
-        <p><span>Unified patient record</span> <span lang="ar" dir="rtl">سجل المريض الموحد</span></p>
-        <ul><li>Radiology</li><li>Blood bank</li><li>Pharmacy</li><li>Billing</li><li>Insurance</li></ul>
-      </div>
-      <div class="txt">
-        <div>
-          <h3>Hospital Management System</h3>
-          <p class="kind">IST Health</p>
-        </div>
-        <div>
-          <p>Eleven hospital functions working from a unified patient record, in English and Arabic. Role-based access, audit trails and signed-record controls are part of the platform, and each department gets its own operational workflow.</p>
-          <p class="stack">Hospital information systems, clinical workflows, RBAC, audit logging, billing, integrations</p>
-          <p><a class="go" href="https://ist.irisstar.tech/">Visit ist.irisstar.tech</a></p>
-        </div>
-      </div>
+      <h3>Aviation Tele Triage</h3>
+      <p class="kind">Clinical workflow platform</p>
+      <p>Remote medical triage built around aviation. Authenticated API workflows cover the queue, clinical handoff, incident handling and governance, alongside runtime configuration and security verification.</p>
+      <p class="stack">Google Cloud Run, API integration, authentication, security validation</p>
+      <p><a class="go" href="https://aviation.irisstar.tech/">Visit aviation.irisstar.tech<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></p>
     </article>
   </div>
 
   <h3 class="more">More projects</h3>
+  <ul class="cards">
+      <li><a href="https://hallaai.com/">
+        <span class="shot"><img src="img/halla.webp" width="1000" height="625" alt="Halla AI home page" loading="lazy"></span>
+        <span class="t"><b>Halla AI</b><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span>
+        <span class="kind">AI product for the Middle East</span>
+        <span class="d">Product website engineering, product communication and implementation support across frontend and backend.</span>
+        <span class="u">hallaai.com</span>
+      </a></li>
+      <li><a href="https://globalconversationoperations.com/">
+        <span class="shot"><img src="img/gco.webp" width="1000" height="625" alt="GCO home page" loading="lazy"></span>
+        <span class="t"><b>GCO</b><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span>
+        <span class="kind">Global Conversation Operations</span>
+        <span class="d">Multi-role architecture, integrations, infrastructure, security and roadmap for chat operations and moderation.</span>
+        <span class="u">globalconversation&#8203;operations.com</span>
+      </a></li>
+      <li><a href="https://medluxetravel.com/">
+        <span class="shot"><img src="img/medluxe.webp" width="1000" height="625" alt="Medluxe Travel home page" loading="lazy"></span>
+        <span class="t"><b>Medluxe Travel</b><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></span>
+        <span class="kind">Medical travel platform</span>
+        <span class="d">Helps prospective customers explore medical-travel options, with lead capture, enquiry workflows and journey automation.</span>
+        <span class="u">medluxetravel.com</span>
+      </a></li>
+  </ul>
   <ul class="list">
-    <li><div><h4>Halla AI</h4><p class="kind">AI product for the Middle East</p></div><p>Product website engineering, product communication and implementation support across frontend and backend.</p><a class="go" href="https://hallaai.com/">hallaai.com</a></li>
-    <li><div><h4>GCO</h4><p class="kind">Global Conversation Operations</p></div><p>Platform for outsourced chat operations and moderation: multi-role architecture, integrations, infrastructure, security and the technical roadmap.</p><a class="go" href="https://globalconversationoperations.com/">globalconversation&#8203;operations.com</a></li>
-    <li><div><h4>MedLuxe Travels</h4><p class="kind">Medical travel platform</p></div><p>Helps prospective customers explore medical-travel options, with lead capture, enquiry workflows and customer-journey automation.</p><a class="go" href="https://medluxetravel.com/">medluxetravel.com</a></li>
-    <li><div><h4>Clean Beauty Room</h4><p class="kind">Natural beauty e-commerce</p></div><p>Online shop for natural and organic beauty and personal care, from product catalogue and discovery to retail workflows.</p><a class="go" href="https://www.yourcleanroom.com/">yourcleanroom.com</a></li>
-    <li><div><h4>Kith</h4><p class="kind">Engineering audit and migration</p></div><p>Architecture review, technical assessment and migration planning for an Indian social platform.</p></li>
-    <li><div><h4>Brandora</h4><p class="kind">AI brand assistant and sales MVP</p></div><p>Product scoping, solution architecture, workflow planning and the commercial proposal for an LLM product.</p></li>
-    <li><div><h4>AI Construction Monitoring</h4><p class="kind">Site operations</p></div><p>Explores capturing site information and turning it into progress visibility, reporting and operational monitoring.</p></li>
+    <li><h4>Clean Beauty Room</h4><p>E-commerce for natural and organic beauty and personal care, from product catalogue and discovery to retail workflows.</p></li>
+    <li><h4>Kith</h4><p>Architecture review, technical assessment and migration planning for an Indian social platform.</p></li>
+    <li><h4>Brandora</h4><p>AI brand assistant and sales MVP: product scoping, solution architecture, workflow planning and the commercial proposal.</p></li>
+    <li><h4>AI Construction Monitoring</h4><p>Explores capturing site information and turning it into progress visibility, reporting and operational monitoring.</p></li>
   </ul>
 </section>
 
 <section class="blush" id="experience">
-  <div class="wrap band">
-    <div class="open">
+  <div class="wrap band split">
+    <div class="stick">
       <h2>Experience</h2>
-      <p>From keeping enterprise systems running to designing the AI that runs inside them.</p>
+      <p class="sub">From keeping enterprise systems running to designing the AI that runs inside them.</p>
+      <p><a class="btn ink" href="Mohammed_Sohail_CV.pdf" download>Download CV</a></p>
     </div>
     <ol class="jobs">
       <li class="now">
-        <div><p class="when">Oct 2026 to now</p><p>Dubai, UAE</p></div>
         <div>
           <h3>Senior Artificial Intelligence Engineer</h3>
-          <p class="kind">Irisstar Technologies L.L.C-FZ</p>
+          <p class="firm">Irisstar Technologies L.L.C-FZ</p>
+          <p class="when">Oct 2026 to now, Dubai, UAE</p>
           <ul>
             <li>Design and build AI features and business-process automation, turning operational requirements into specifications, services and delivery plans.</li>
             <li>Integrate AI model services with Python backends, REST APIs and external platforms, with structured inputs and outputs from end to end.</li>
@@ -245,10 +303,10 @@
         </div>
       </li>
       <li>
-        <div><p class="when">Mar to Sep 2026</p><p>UAE, remote</p></div>
         <div>
           <h3>Artificial Intelligence Engineer</h3>
-          <p class="kind">Call IQ Labs</p>
+          <p class="firm">Call IQ Labs</p>
+          <p class="when">Mar to Sep 2026, UAE, remote</p>
           <ul>
             <li>Architected and developed Call IQ, a multi-tenant voice receptionist for inbound calls, lead qualification, booking and service requests.</li>
             <li>Engineered real-time voice pipelines joining telephony, WebSocket audio, speech recognition, LLM dialogue and text to speech.</li>
@@ -259,10 +317,10 @@
         </div>
       </li>
       <li>
-        <div><p class="when">Sep 2025 to Jan 2026</p><p>Bengaluru, India</p></div>
         <div>
           <h3>Generative AI Applications Engineer</h3>
-          <p class="kind">ISAN Data Systems Pvt. Ltd.</p>
+          <p class="firm">ISAN Data Systems Pvt. Ltd.</p>
+          <p class="when">Sep 2025 to Jan 2026, Bengaluru, India</p>
           <ul>
             <li>Integrated OpenAI and Microsoft Azure AI services into Python applications and enterprise workflows.</li>
             <li>Implemented RAG and vector search over enterprise knowledge, from document ingestion and embeddings to retrieval and response.</li>
@@ -271,10 +329,10 @@
         </div>
       </li>
       <li>
-        <div><p class="when">Aug 2022 to Jul 2025</p><p>Bengaluru, India</p></div>
         <div>
           <h3>Associate Software Engineer</h3>
-          <p class="kind">Rakuten India Enterprise Pvt. Ltd.</p>
+          <p class="firm">Rakuten India Enterprise Pvt. Ltd.</p>
+          <p class="when">Aug 2022 to Jul 2025, Bengaluru, India</p>
           <ul>
             <li>Supported enterprise applications in production, contributing to service availability and stability.</li>
             <li>Investigated incidents, carried out root-cause analysis and coordinated technical resolution.</li>
@@ -284,10 +342,10 @@
         </div>
       </li>
       <li>
-        <div><p class="when">Jan to Jul 2022</p><p>Bengaluru, India</p></div>
         <div>
           <h3>IT Infrastructure &amp; Automation Intern</h3>
-          <p class="kind">COSS, with Prodevans / Red Hat</p>
+          <p class="firm">COSS, with Prodevans / Red Hat</p>
+          <p class="when">Jan to Jul 2022, Bengaluru, India</p>
           <ul>
             <li>Created Python scripts for Linux administration and repetitive support tasks, working with foundational AWS, Docker, Kubernetes and CI/CD.</li>
           </ul>
@@ -298,10 +356,8 @@
 </section>
 
 <section class="wrap band" id="skills">
-  <div class="open">
-    <h2>Skills</h2>
-    <p>The model is one part of the system. I work on the rest of it too.</p>
-  </div>
+  <h2>Skills</h2>
+  <p class="sub">The model is one part of the system. I work on the rest of it too.</p>
   <dl class="skills">
     <div><dt>LLMs and generative AI</dt><dd>OpenAI, Anthropic Claude, Azure OpenAI, Microsoft Azure AI, prompt and context engineering, structured outputs, model evaluation, error analysis</dd></div>
     <div><dt>Agents and orchestration</dt><dd>Multi-agent systems, tool and function calling, workflow orchestration, task routing, decision support, human-in-the-loop approvals</dd></div>
@@ -319,8 +375,7 @@
     <div>
       <h2>Education</h2>
       <h3>B.Tech, Computer Science &amp; Engineering</h3>
-      <p class="kind">Sharnbasva University, Kalaburagi</p>
-      <p>2018 to 2022</p>
+      <p class="kind">Sharnbasva University, Kalaburagi, 2018 to 2022</p>
       <h3 class="lang">Languages</h3>
       <dl class="tongues">
         <div><dt>Hindi</dt><dd>Native or bilingual</dd></div>
@@ -356,6 +411,7 @@
       <li>Dubai, United Arab Emirates</li>
     </ul>
   </div>
+  <div class="rest" id="rest" aria-hidden="true"></div>
 </footer>
 <script src="js/main.js"></script>
 </body>

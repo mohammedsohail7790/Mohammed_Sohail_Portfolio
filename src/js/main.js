@@ -26,8 +26,8 @@
 
   let now = LENGTH, playing = false, last = 0;
 
-  function drawWave() {
-    const w = wave.clientWidth, h = wave.clientHeight, step = 7;
+  function bars(box) {
+    const w = box.clientWidth, h = box.clientHeight, step = 7;
     const paths = { Caller: '', Agent: '', quiet: '' };
     for (let i = 0, x = step / 2; x < w; i++, x += step) {
       const t = (x / w) * LENGTH;
@@ -42,10 +42,15 @@
       }
       paths[seg ? seg.who : 'quiet'] += `M${x.toFixed(1)} ${((h - size) / 2).toFixed(1)}v${size.toFixed(1)}`;
     }
-    const svg = `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" fill="none" stroke-width="3" stroke-linecap="round">
+    return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" fill="none" stroke-width="3" stroke-linecap="round">
       <path d="${paths.quiet}" stroke="#a56472"/><path d="${paths.Caller}" stroke="#fff"/><path d="${paths.Agent}" stroke="#ff6f52"/></svg>`;
+  }
+
+  function drawWaves() {
+    const svg = bars(wave);
     wave.querySelector('.dim').innerHTML = svg;
     wave.querySelector('.lit').innerHTML = svg;
+    $('rest').innerHTML = bars($('rest'));
   }
 
   function show(t, live) {
@@ -89,11 +94,64 @@
   });
   seek.addEventListener('input', () => { setPlaying(false); show(+seek.value, true); });
 
-  const waveSize = new ResizeObserver(drawWave);
+  const waveSize = new ResizeObserver(drawWaves);
   waveSize.observe(wave);
-  drawWave();
+  drawWaves();
   if (calm.matches) show(LENGTH);
   else { show(START); setTimeout(() => { if (now === START) setPlaying(true); }, 1200); }
+}
+
+// Phone menu.
+{
+  const menu = document.getElementById('menu');
+  document.getElementById('open').addEventListener('click', () => menu.showModal());
+  document.getElementById('shut').addEventListener('click', () => menu.close());
+  menu.addEventListener('click', e => { if (e.target.closest('ul a')) menu.close(); });
+  matchMedia('(min-width: 801px)').addEventListener('change', e => { if (e.matches) menu.close(); });
+}
+
+// Underline the section being read.
+{
+  const links = [...document.querySelectorAll('nav a')];
+  const spy = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      const link = links.find(a => a.hash === `#${target.id}`);
+      if (isIntersecting) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+    }
+  }, { rootMargin: '-45% 0px -54% 0px' });
+  for (const a of links) spy.observe(document.querySelector(a.hash));
+}
+
+// Hospital screens: buttons move the reel, and swiping the reel moves the buttons.
+{
+  const tour = document.getElementById('tour');
+  const reel = tour.querySelector('.reel');
+  const tabs = tour.querySelector('.tabs');
+  const buttons = [...tabs.children], slides = [...reel.children];
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let shown = 0;
+  const place = i => slides[i].offsetLeft - slides[0].offsetLeft;
+
+  function mark(i) {
+    if (i === shown) return;
+    buttons[shown].setAttribute('aria-pressed', 'false');
+    buttons[i].setAttribute('aria-pressed', 'true');
+    shown = i;
+    const b = buttons[i];
+    tabs.scrollTo({ left: b.offsetLeft - (tabs.clientWidth - b.offsetWidth) / 2, behavior: still.matches ? 'auto' : 'smooth' });
+  }
+
+  buttons.forEach((b, i) => b.addEventListener('click', () => {
+    // Neighbouring screens slide; distant ones cut straight there.
+    reel.scrollTo({ left: place(i), behavior: still.matches || Math.abs(i - shown) > 1 ? 'instant' : 'smooth' });
+    mark(i);
+  }));
+  let wait;
+  reel.addEventListener('scroll', () => {
+    clearTimeout(wait);
+    wait = setTimeout(() => mark(Math.round(reel.scrollLeft / Math.max(1, place(1)))), 80);
+  }, { passive: true });
+  addEventListener('resize', () => reel.scrollTo({ left: place(shown), behavior: 'instant' }));
 }
 
 // Copy the email address.
