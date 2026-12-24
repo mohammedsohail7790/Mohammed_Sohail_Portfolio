@@ -49,8 +49,11 @@
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
     </nav>
+    <div class="quick">
+      <a class="btn soft cv" href="Mohammed_Sohail_CV.pdf" download>Download CV</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
     <button type="button" id="open" aria-haspopup="dialog">Menu</button>
   </div>
 </header>
@@ -68,130 +71,153 @@
 </dialog>
 
 <main id="top">
-<section class="wrap hero" aria-labelledby="who">
-  <div class="words">
-    <p class="role">Senior AI Engineer, Dubai</p>
-    <h1 id="who"><span>Mohammed</span> <span>Sohail</span></h1>
-    <p class="lead"><strong>I design, build and deploy AI systems for business.</strong> Voice agents, workflow automation, document intelligence and enterprise platforms.</p>
-    <p class="actions"><a class="btn" href="mailto:md.sohail.8618@gmail.com">Email me</a><a class="btn soft" href="Mohammed_Sohail_CV.pdf" download>Download CV</a></p>
+<section class="hero" aria-labelledby="who">
+  <div class="wrap intro">
+    <div class="words">
+      <h1 id="who"><span class="id"><b>Mohammed Sohail</b> Senior AI Engineer, Dubai</span> I design, build and deploy AI systems for business.</h1>
+      <p class="lead">Voice agents, workflow automation, document intelligence and enterprise platforms, from solution architecture to cloud deployment.</p>
+      <p class="actions"><a class="btn" href="mailto:md.sohail.8618@gmail.com">Email me</a><a class="btn soft cv" href="Mohammed_Sohail_CV.pdf" download>Download CV</a></p>
+    </div>
+    <div class="me">
+      <img src="img/portrait.webp" srcset="img/portrait-500.webp 500w, img/portrait.webp 1000w" sizes="(max-width: 679px) 200px, 360px" width="1000" height="1000" alt="Portrait of Mohammed Sohail in a dark suit and tie" fetchpriority="high">
+    </div>
   </div>
-  <div class="scene">
-    <img src="img/portrait.webp" srcset="img/portrait-500.webp 500w, img/portrait.webp 1000w" sizes="(max-width: 679px) 240px, 420px" width="1000" height="1000" alt="Portrait of Mohammed Sohail in a dark suit and tie" fetchpriority="high">
+  <div class="stage">
+    <div class="wrap">
+      <ul class="screens">
+        <li class="shot a"><img src="img/calliq-app.webp" width="1386" height="722" alt="Call IQ, where a business sets up its AI phone agent"></li>
+        <li class="shot b"><img src="img/klaros-wide.webp" width="1211" height="520" alt="Klaros AI, open on its list of leads"></li>
+        <li class="shot c"><img src="img/ist-emergency.webp" srcset="img/ist-emergency-1200.webp 1200w, img/ist-emergency.webp 2400w" sizes="(max-width: 679px) 160vw, 860px" width="2400" height="1440" alt="Hospital Management System, open on the emergency department board"></li>
+      </ul>
+      <div class="firms">
+        <p>Where I have worked</p>
+        <ul><li>Irisstar Technologies</li><li>Call IQ Labs</li><li>ISAN Data Systems</li><li>Rakuten India</li></ul>
+      </div>
+    </div>
   </div>
 </section>
 
-<dl class="wrap facts">
-  <div><dt>Now</dt><dd>Irisstar Technologies</dd></div>
-  <div><dt>Before</dt><dd>Call IQ Labs, ISAN Data Systems, Rakuten India</dd></div>
-  <div><dt>Experience</dt><dd>In software and AI since 2022</dd></div>
-  <div><dt>Languages</dt><dd>English, Hindi, Urdu, Kannada</dd></div>
-</dl>
-
-<section class="tint" id="services">
-  <div class="wrap band">
-    <div class="head" data-rise>
-      <h2>Services</h2>
-      <p>What I can design, build and deploy for your team. Each one links to work I have already done.</p>
-    </div>
-    <ul class="offers" data-rise>
-      <li class="offer">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3H9l2 5-2.6 1.6a11.5 11.5 0 0 0 6 6L16 13l5 2v2.5a3.5 3.5 0 0 1-3.5 3.5A14.5 14.5 0 0 1 3 6.5 3.5 3.5 0 0 1 6.5 3zM14.5 3.5a6 6 0 0 1 6 6M14.5 7a2.5 2.5 0 0 1 2.5 2.5"/></svg>
+<section class="band wrap" id="services">
+  <h2 data-rise>Services. <span>Six ways I can help your team, each linked to work I have already done.</span></h2>
+  <ul class="bento">
+    <li class="cell w7" id="ai-voice-agents" data-rise>
+      <div class="txt">
         <h3>AI voice agents</h3>
         <p>Phone agents that answer calls, qualify leads and book appointments, then hand over to a person when needed.</p>
-        <ul><li>Live two-way speech</li><li>Call routing and human handoff</li><li>Call summaries and CRM updates</li></ul>
-        <a class="go" href="#calliq">See Call IQ<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
-      </li>
-      <li class="offer">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4h6v6h-6zM14.5 14h6v6h-6zM6.5 10v4a3 3 0 0 0 3 3h5M14.5 7h6M17.5 4v6"/></svg>
+        <a class="go" href="#calliq">See Call IQ<svg class="arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+      </div>
+        <div class="draw" aria-hidden="true"><div class="pic call">
+          <div class="ui"><p class="cap"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3H9l2 5-2.6 1.6a11.5 11.5 0 0 0 6 6L16 13l5 2v2.5a3.5 3.5 0 0 1-3.5 3.5A14.5 14.5 0 0 1 3 6.5 3.5 3.5 0 0 1 6.5 3z"/></svg><b>Incoming call</b><span>00:42</span></p><svg class="wave" viewBox="0 0 250 70" aria-hidden="true"><rect x="2" y="30" width="5" height="10" rx="2.5"/><rect x="12" y="26" width="5" height="18" rx="2.5"/><rect x="22" y="20" width="5" height="30" rx="2.5"/><rect x="32" y="24" width="5" height="22" rx="2.5"/><rect x="42" y="15" width="5" height="40" rx="2.5"/><rect x="52" y="8" width="5" height="54" rx="2.5"/><rect x="62" y="18" width="5" height="34" rx="2.5"/><rect x="72" y="12" width="5" height="46" rx="2.5"/><rect x="82" y="4" width="5" height="62" rx="2.5"/><rect x="92" y="11" width="5" height="48" rx="2.5"/><rect x="102" y="20" width="5" height="30" rx="2.5"/><rect x="112" y="9" width="5" height="52" rx="2.5"/><rect x="122" y="2" width="5" height="66" rx="2.5"/><rect x="132" y="13" width="5" height="44" rx="2.5"/><rect x="142" y="21" width="5" height="28" rx="2.5"/><rect x="152" y="15" width="5" height="40" rx="2.5"/><rect x="162" y="7" width="5" height="56" rx="2.5"/><rect x="172" y="17" width="5" height="36" rx="2.5"/><rect x="182" y="24" width="5" height="22" rx="2.5"/><rect x="192" y="18" width="5" height="34" rx="2.5"/><rect x="202" y="12" width="5" height="46" rx="2.5"/><rect x="212" y="21" width="5" height="28" rx="2.5"/><rect x="222" y="27" width="5" height="16" rx="2.5"/><rect x="232" y="23" width="5" height="24" rx="2.5"/><rect x="242" y="29" width="5" height="12" rx="2.5"/></svg><p class="say">Can someone visit on Thursday?</p><p class="say agent">Yes, 10:00 is free on Thursday. Shall I book it?</p><p class="say">Yes, please.</p></div>
+          <div class="ui side"><p class="cap"><b>After the call</b></p><dl><div><dt>Request</dt><dd>Site visit</dd></div><div><dt>Priority</dt><dd>Normal</dd></div><div><dt>Booked</dt><dd>Thursday, 10:00</dd></div><div><dt>CRM</dt><dd><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Updated</dd></div></dl></div>
+        </div></div>
+    </li>
+    <li class="cell w5" id="workflow-automation" data-rise>
+      <div class="txt">
         <h3>Workflow automation</h3>
-        <p>AI agents that route tasks, work with your business tools and wait for a person to approve the important steps.</p>
-        <ul><li>Multi-agent workflows</li><li>Tool and function calling</li><li>Human approval steps</li></ul>
-        <a class="go" href="#klaros">See Klaros AI<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
-      </li>
-      <li class="offer">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 21H6a1.5 1.5 0 0 1-1.5-1.5v-15A1.5 1.5 0 0 1 6 3h7l5 5v2.5M13 3v5h5M8.5 12.5H11M8.5 16.5h1M18.8 16.8a2.8 2.8 0 1 1-5.6 0 2.8 2.8 0 0 1 5.6 0zM18.2 19l2.6 2.5"/></svg>
+        <p>AI agents that route tasks, use your business tools and wait for a person to approve the important steps.</p>
+        <a class="go" href="#klaros">See Klaros AI<svg class="arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+      </div>
+        <div class="draw" aria-hidden="true"><div class="pic flow"><ol class="ui"><li class="done"><i><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></i><b>Request received</b><span>Sorted by the routing agent</span></li><li class="done"><i><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg></i><b>Quote drafted</b><span>Using price list and history</span></li><li class="now"><i></i><b>Waiting for approval</b><span class="acts"><em>Approve</em><em>Edit</em></span></li><li><i></i><b>Send to customer</b><span>Runs after approval</span></li></ol></div></div>
+    </li>
+    <li class="cell w5" id="document-intelligence" data-rise>
+      <div class="txt">
         <h3>Document intelligence</h3>
         <p>Search and answers based on your own documents, with the key information pulled out as structured data.</p>
-        <ul><li>Retrieval-augmented generation (RAG)</li><li>Semantic and vector search</li><li>Extraction and classification</li></ul>
-        <a class="go" href="#isan">See ISAN Data Systems<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
-      </li>
-      <li class="offer">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1zM3 9.5h18M9 9.5v10M12.5 13h5M12.5 16h3"/></svg>
+        <a class="go" href="#isan">See ISAN Data Systems<svg class="arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+      </div>
+        <div class="draw" aria-hidden="true"><div class="pic docs"><div class="ui page"><b>Supplier agreement</b><i></i><i></i><i class="hit"></i><i class="hit s"></i><i></i><i class="s"></i><i></i><i></i></div><div class="ui ask"><p class="q">What is the notice period?</p><p><b>30 days, in writing.</b></p><p class="src">Supplier agreement, page 4</p></div></div></div>
+    </li>
+    <li class="cell w7" id="enterprise-platforms" data-rise>
+      <div class="txt">
         <h3>Enterprise platforms</h3>
-        <p>Complete systems for many teams and departments, working from one shared record, in healthcare and beyond.</p>
-        <ul><li>Solution architecture</li><li>Role-based access and audit trails</li><li>Dashboards and reporting</li></ul>
-        <a class="go" href="#tour">See the hospital system<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
-      </li>
-      <li class="offer">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3.5a6 6 0 0 1-12 0zM12 17.5V21"/></svg>
+        <p>Complete systems for many teams and departments, working from one shared record, with role-based access and audit trails.</p>
+        <a class="go" href="#tour">See the hospital system<svg class="arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+      </div>
+        <div class="draw" aria-hidden="true"><div class="pic plat"><img src="img/ist-beds.webp" srcset="img/ist-beds-1200.webp 1200w, img/ist-beds.webp 2400w" sizes="(max-width: 679px) 130vw, 760px" width="2400" height="1440" alt="" loading="lazy"></div></div>
+    </li>
+    <li class="cell w7" id="ai-integration-and-apis" data-rise>
+      <div class="txt">
         <h3>AI integration and APIs</h3>
-        <p>AI models connected to the software you already use, through dependable Python services.</p>
-        <ul><li>OpenAI, Claude and Azure AI</li><li>REST APIs, webhooks and events</li><li>CRM and third-party integrations</li></ul>
-        <a class="go" href="#irisstar">See my work at Irisstar<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
-      </li>
-      <li class="offer">
-        <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.5-8.97A6 6 0 0 1 18 10.2 4 4 0 0 1 17.5 18M12 21v-8M8.8 15.8L12 12.6l3.2 3.2"/></svg>
+        <p>AI models connected to the software you already use, through dependable Python services, REST APIs and webhooks.</p>
+        <a class="go" href="#irisstar">See my work at Irisstar<svg class="arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+      </div>
+        <div class="draw" aria-hidden="true"><div class="pic"><svg class="hub" viewBox="0 0 640 260"><path class="wire" d="M104 52C190 52 190 130 262 130"/><path class="wire" d="M378 130C450 130 450 52 536 52"/><path class="wire" d="M104 130C190 130 190 130 262 130"/><path class="wire" d="M378 130C450 130 450 130 536 130"/><path class="wire" d="M104 208C190 208 190 130 262 130"/><path class="wire" d="M378 130C450 130 450 208 536 208"/><path class="wire hot" pathLength="1" d="M104 52C190 52 190 130 262 130"/><path class="wire hot" pathLength="1" d="M104 130C190 130 190 130 262 130"/><path class="wire hot" pathLength="1" d="M104 208C190 208 190 130 262 130"/><path class="wire hot late" pathLength="1" d="M378 130C450 130 450 52 536 52"/><path class="wire hot late" pathLength="1" d="M378 130C450 130 450 130 536 130"/><path class="wire hot late" pathLength="1" d="M378 130C450 130 450 208 536 208"/><rect class="tile" x="40" y="20" width="64" height="64" rx="16"/><image href="img/logos/openai.svg" x="55" y="35" width="34" height="34"/><rect class="tile" x="40" y="98" width="64" height="64" rx="16"/><image href="img/logos/claude.svg" x="55" y="113" width="34" height="34"/><rect class="tile" x="40" y="176" width="64" height="64" rx="16"/><image href="img/logos/azure.svg" x="55" y="191" width="34" height="34"/><rect class="tile" x="536" y="20" width="64" height="64" rx="16"/><image href="img/logos/twilio.svg" x="551" y="35" width="34" height="34"/><rect class="tile" x="536" y="98" width="64" height="64" rx="16"/><image href="img/logos/postgresql.svg" x="551" y="113" width="34" height="34"/><rect class="tile" x="536" y="176" width="64" height="64" rx="16"/><image href="img/logos/react.svg" x="551" y="191" width="34" height="34"/><rect class="core" x="262" y="72" width="116" height="116" rx="28"/><image href="img/logos/python.svg" x="297" y="95" width="46" height="46"/><text x="320" y="168">Your API</text></svg></div></div>
+    </li>
+    <li class="cell w5" id="cloud-and-security" data-rise>
+      <div class="txt">
         <h3>Cloud and security</h3>
         <p>Applications packaged, released and monitored in the cloud, with security checked before launch.</p>
-        <ul><li>Google Cloud, AWS and Azure</li><li>Docker and CI/CD pipelines</li><li>API security and monitoring</li></ul>
-        <a class="go" href="#aviation">See Aviation Tele Triage<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
-      </li>
-    </ul>
-  </div>
+        <a class="go" href="#aviation">See Aviation Tele Triage<svg class="arrow down" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5"/></svg></a>
+      </div>
+        <div class="draw" aria-hidden="true"><div class="pic ship"><div class="ui"><p class="cap"><img src="img/logos/googlecloud.svg" width="24" height="24" alt="" loading="lazy"><b>Release</b><span>Cloud Run</span></p><ul><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Container built</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Tests passed</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Access and headers checked</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Deployed</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Health check passed</li></ul></div></div></div>
+    </li>
+  </ul>
+  <p class="note">Interface drawings use sample content. The bed board is the real product, showing a sample hospital.</p>
 </section>
 
-<section class="wrap band" id="work">
-  <h2 data-rise>Selected work</h2>
-
-  <article class="card big" id="tour" data-rise>
-    <div class="txt">
-      <h3>Hospital Management System</h3>
-      <p class="kind">IST Health</p>
-      <p>Eleven hospital functions, from emergency to billing, working from one patient record. Includes role-based access, audit trails and signed-record controls, in English and Arabic.</p>
-      <a class="go" href="https://ist.irisstar.tech/">ist.irisstar.tech<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-      <p class="cap">Screens show a sample hospital, not real patients.</p>
-    </div>
-    <div class="view">
+<section id="work">
+  <div class="wrap band">
+    <h2 data-rise>Selected work. <span>Products for healthcare, customer calls and business operations.</span></h2>
+    <article id="tour" data-rise>
+      <div class="about">
+        <div><h3>Hospital Management System</h3><p class="kind">IST Health</p></div>
+        <div><p>One patient record shared by eleven hospital functions, with role-based access, audit trails and signed-record controls, in English and Arabic.</p><a class="go" href="https://ist.irisstar.tech/">ist.irisstar.tech<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a></div>
+      </div>
+      <div class="view">
       <div class="tabs" role="group" aria-label="Choose a screen"><i></i><button type="button" aria-pressed="true">Dashboard</button><button type="button" aria-pressed="false">Emergency</button><button type="button" aria-pressed="false">Bed board</button><button type="button" aria-pressed="false">Theatre</button><button type="button" aria-pressed="false">Laboratory</button><button type="button" aria-pressed="false">Pharmacy</button><button type="button" aria-pressed="false">Billing</button><button type="button" aria-pressed="false" lang=ar>العربية</button></div>
       <div class="reel" tabindex="0" role="region" aria-label="IST Health screens, scroll sideways">
-          <img src="img/ist-dashboard.webp" srcset="img/ist-dashboard-1200.webp 1200w, img/ist-dashboard.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Hospital dashboard with patients, queue, emergency, beds and items needing attention" loading="lazy">
-          <img src="img/ist-emergency.webp" srcset="img/ist-emergency-1200.webp 1200w, img/ist-emergency.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Emergency department board with patients in triage, treatment and observation" loading="lazy">
-          <img src="img/ist-beds.webp" srcset="img/ist-beds-1200.webp 1200w, img/ist-beds.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Live bed board for a general ward" loading="lazy">
-          <img src="img/ist-theatre.webp" srcset="img/ist-theatre-1200.webp 1200w, img/ist-theatre.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Pre-operative checklist for a knee arthroscopy" loading="lazy">
-          <img src="img/ist-lab.webp" srcset="img/ist-lab-1200.webp 1200w, img/ist-lab.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Laboratory queue with samples to collect" loading="lazy">
-          <img src="img/ist-pharmacy.webp" srcset="img/ist-pharmacy-1200.webp 1200w, img/ist-pharmacy.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Pharmacy dispensing queue with stock levels" loading="lazy">
-          <img src="img/ist-billing.webp" srcset="img/ist-billing-1200.webp 1200w, img/ist-billing.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="Billing and cash office with invoices" loading="lazy">
-          <img src="img/ist-dashboard-ar.webp" srcset="img/ist-dashboard-ar-1200.webp 1200w, img/ist-dashboard-ar.webp 2400w" sizes="(max-width: 860px) 150vw, 860px" width="2400" height="1440" alt="The same hospital dashboard in Arabic, laid out right to left" loading="lazy" class=rtl>
+          <img src="img/ist-dashboard.webp" srcset="img/ist-dashboard-1200.webp 1200w, img/ist-dashboard.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Hospital dashboard with patients, queue, emergency, beds and items needing attention" loading="lazy">
+          <img src="img/ist-emergency.webp" srcset="img/ist-emergency-1200.webp 1200w, img/ist-emergency.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Emergency department board with patients in triage, treatment and observation" loading="lazy">
+          <img src="img/ist-beds.webp" srcset="img/ist-beds-1200.webp 1200w, img/ist-beds.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Live bed board for a general ward" loading="lazy">
+          <img src="img/ist-theatre.webp" srcset="img/ist-theatre-1200.webp 1200w, img/ist-theatre.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Pre-operative checklist for a knee arthroscopy" loading="lazy">
+          <img src="img/ist-lab.webp" srcset="img/ist-lab-1200.webp 1200w, img/ist-lab.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Laboratory queue with samples to collect" loading="lazy">
+          <img src="img/ist-pharmacy.webp" srcset="img/ist-pharmacy-1200.webp 1200w, img/ist-pharmacy.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Pharmacy dispensing queue with stock levels" loading="lazy">
+          <img src="img/ist-billing.webp" srcset="img/ist-billing-1200.webp 1200w, img/ist-billing.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="Billing and cash office with invoices" loading="lazy">
+          <img src="img/ist-dashboard-ar.webp" srcset="img/ist-dashboard-ar-1200.webp 1200w, img/ist-dashboard-ar.webp 2400w" sizes="(max-width: 860px) 150vw, 1080px" width="2400" height="1440" alt="The same hospital dashboard in Arabic, laid out right to left" loading="lazy" class=rtl>
+      </div>
+      </div>
+      <ul class="depts" aria-label="Hospital functions covered"><li>Outpatient</li><li>Emergency</li><li>Inpatient</li><li>Nursing</li><li>Theatre</li><li>Laboratory</li><li>Radiology</li><li>Blood bank</li><li>Pharmacy</li><li>Billing</li><li>Insurance</li></ul>
+      <p class="note">Screens show a sample hospital, not real patients.</p>
+    </article>
+  </div>
+
+  <article class="night" id="calliq">
+    <div class="wrap band">
+      <div class="duo" data-rise>
+        <div class="txt">
+          <h3>Call IQ</h3>
+          <p class="kind">Multi-tenant AI voice receptionist</p>
+          <p>Answers calls, qualifies leads, books appointments and picks out emergencies. I architected and developed the platform, from the real-time voice pipeline to the FastAPI services behind it.</p>
+          <p class="stack">Python, FastAPI, OpenAI, Vapi, Twilio, Deepgram, ElevenLabs, PostgreSQL, Redis, Docker</p>
+          <a class="go" href="https://calliqlabs.com/">calliqlabs.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
+        </div>
+        <div class="shot"><img src="img/calliq-app.webp" width="1386" height="722" alt="Call IQ settings where a business sets its agent’s name, greeting, tone and instructions" loading="lazy"></div>
+      </div>
+      <div class="path" data-rise>
+        <div><h4>How a call is handled</h4>
+        <ol>
+          <li><span class="tile"><img src="img/logos/twilio.svg" width="32" height="32" alt="" loading="lazy"></span><b>Phone call</b><span>Twilio</span></li>
+          <li><span class="tile"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2l2-6 3.5 13 3-10 2 5 1.5-2h4"/></svg></span><b>Live audio</b><span>WebSocket</span></li>
+          <li><span class="tile"><img src="img/logos/deepgram.svg" width="32" height="32" alt="" loading="lazy"></span><b>Speech to text</b><span>Deepgram</span></li>
+          <li><span class="tile"><img src="img/logos/openai.svg" width="32" height="32" alt="" loading="lazy"></span><b>Conversation</b><span>OpenAI</span></li>
+          <li><span class="tile"><img src="img/logos/elevenlabs.svg" width="32" height="32" alt="" loading="lazy"></span><b>Spoken reply</b><span>ElevenLabs</span></li>
+        </ol></div>
+        <div class="after"><h4>What the business gets</h4><ul><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Caller details and request</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Priority and emergency flags</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Transcript and summary</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>CRM update</li><li><svg class="ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Handoff to a person</li></ul></div>
       </div>
     </div>
   </article>
 
-  <article class="card big blue" id="calliq" data-rise>
-    <div class="txt">
-      <h3>Call IQ</h3>
-      <p class="kind">Multi-tenant AI voice receptionist</p>
-      <p>Answers calls, qualifies leads, books appointments and picks out emergencies. I architected and developed the platform: real-time voice pipeline, FastAPI services and structured extraction after every call.</p>
-      <p class="stack">Python, FastAPI, OpenAI, Vapi, Twilio, Deepgram, ElevenLabs, PostgreSQL, Redis, Docker</p>
-      <a class="go" href="https://calliqlabs.com/">calliqlabs.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-    </div>
-    <div class="view"><img class="app" src="img/calliq-app.webp" width="1386" height="722" alt="Call IQ settings where a business sets its agent’s name, greeting, tone and instructions" loading="lazy"></div>
-  </article>
-
-  <ul class="minor">
-      <li class="card half" id="klaros">
-        <div class="pic">
-          <img src="img/klaros.webp" width="898" height="510" alt="Klaros dashboard open on leads, with sections for sales, marketing, finance and operations" loading="lazy">
-        </div>
-        <div class="txt">
-          <h3>Klaros AI</h3>
-          <p class="kind">Executive operating system</p>
-          <p>Company graph, RAG pipelines, evidence extraction and workflows that wait for human approval.</p>
-          <a class="go" href="https://meetklaros.com/">meetklaros.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-        </div>
+  <div class="wrap band">
+    <ul class="cards">
+      <li class="proj w6" id="klaros">
+        <div class="pic"><img src="img/klaros.webp" width="898" height="510" alt="Klaros dashboard open on leads, with sections for sales, marketing, finance and operations" loading="lazy"></div>
+        <h3>Klaros AI</h3>
+        <p class="kind">Executive operating system</p>
+        <p>Company graph, RAG pipelines, evidence extraction and workflows that wait for human approval.</p>
+        <a class="go" href="https://meetklaros.com/">meetklaros.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
       </li>
-      <li class="card half" id="aviation">
-        <div class="pic">
-          <svg viewBox="0 0 440 250" role="img" aria-label="A flight path from queue to clinical handoff to incident handling, above a ground layer of governance and authentication">
+      <li class="proj w6" id="aviation">
+        <div class="pic"><svg viewBox="0 0 440 250" role="img" aria-label="A flight path from queue to clinical handoff to incident handling, above a ground layer of governance and authentication">
             <defs><linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c2fb"/><stop offset="1" stop-color="#eaf1ff"/></linearGradient></defs>
             <rect width="440" height="250" fill="url(#air)"/>
             <g fill="#fff" opacity=".85"><path d="M296 60a13 13 0 0 1 24-7 17 17 0 0 1 32 5 11 11 0 0 1 1 22h-55a10 10 0 0 1-2-20z"/><path d="M62 82a9 9 0 0 1 17-5 12 12 0 0 1 22 4 8 8 0 0 1 1 15H64a7 7 0 0 1-2-14z"/></g>
@@ -201,61 +227,46 @@
             <g fill="#0c1424"><circle cx="42" cy="162" r="6"/><circle cx="398" cy="108" r="6"/></g>
             <g class="plane"><path d="M30 0C30-4 22-5 15-5H6L-8-24H-14L-6-5H-19L-25-12H-29L-25 0-29 12H-25L-19 5H-6L-14 24H-8L6 5H15C22 5 30 4 30 0Z"/></g>
             <g class="labels"><text x="56" y="168">Queue</text><text x="220" y="28" text-anchor="middle">Clinical handoff</text><text x="418" y="138" text-anchor="end">Incident handling</text><text x="220" y="236" text-anchor="middle" fill="#fff">Governance and authentication</text></g>
-          </svg>
-        </div>
-        <div class="txt">
-          <h3>Aviation Tele Triage</h3>
-          <p class="kind">Clinical workflow platform on Google Cloud Run</p>
-          <p>Authenticated API workflows for the queue, clinical handoff, incidents and governance.</p>
-          <a class="go" href="https://aviation.irisstar.tech/">aviation.irisstar.tech<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-        </div>
+          </svg></div>
+        <h3>Aviation Tele Triage</h3>
+        <p class="kind">Clinical workflow platform on Google Cloud Run</p>
+        <p>Authenticated API workflows for the queue, clinical handoff, incidents and governance.</p>
+        <a class="go" href="https://aviation.irisstar.tech/">aviation.irisstar.tech<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
       </li>
-      <li class="card ">
-        <div class="pic">
-          <img src="img/halla.webp" width="1000" height="625" alt="Halla AI home page" loading="lazy">
-        </div>
-        <div class="txt">
-          <h3>Halla AI</h3>
-          <p class="kind">AI product for the Middle East</p>
-          <p>Website engineering, product communication and implementation support.</p>
-          <a class="go" href="https://hallaai.com/">hallaai.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-        </div>
+      <li class="proj w4" id="halla">
+        <div class="pic"><img src="img/halla.webp" width="1000" height="625" alt="Halla AI home page" loading="lazy"></div>
+        <h3>Halla AI</h3>
+        <p class="kind">AI product for the Middle East</p>
+        <p>Website engineering, product communication and implementation support.</p>
+        <a class="go" href="https://hallaai.com/">hallaai.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
       </li>
-      <li class="card ">
-        <div class="pic">
-          <img src="img/gco.webp" width="1000" height="625" alt="GCO home page" loading="lazy">
-        </div>
-        <div class="txt">
-          <h3>GCO</h3>
-          <p class="kind">Global Conversation Operations</p>
-          <p>Multi-role architecture, integrations, security and roadmap for chat operations.</p>
-          <a class="go" href="https://globalconversationoperations.com/">Visit GCO<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-        </div>
+      <li class="proj w4" id="gco">
+        <div class="pic"><img src="img/gco.webp" width="1000" height="625" alt="GCO home page" loading="lazy"></div>
+        <h3>GCO</h3>
+        <p class="kind">Global Conversation Operations</p>
+        <p>Multi-role architecture, integrations, security and roadmap for chat operations.</p>
+        <a class="go" href="https://globalconversationoperations.com/">Visit GCO<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
       </li>
-      <li class="card ">
-        <div class="pic">
-          <img src="img/medluxe.webp" width="1000" height="625" alt="Medluxe Travel home page" loading="lazy">
-        </div>
-        <div class="txt">
-          <h3>Medluxe Travel</h3>
-          <p class="kind">Medical travel platform</p>
-          <p>Lead capture, enquiry workflows and customer-journey automation.</p>
-          <a class="go" href="https://medluxetravel.com/">medluxetravel.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
-        </div>
+      <li class="proj w4" id="medluxe">
+        <div class="pic"><img src="img/medluxe.webp" width="1000" height="625" alt="Medluxe Travel home page" loading="lazy"></div>
+        <h3>Medluxe Travel</h3>
+        <p class="kind">Medical travel platform</p>
+        <p>Lead capture, enquiry workflows and customer-journey automation.</p>
+        <a class="go" href="https://medluxetravel.com/">medluxetravel.com<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
       </li>
-  </ul>
-
-  <ul class="also" data-rise>
-    <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C4 10 9 4 20 4c0 11-6 16-15 15zM5 19c2-5 5-8 9-10"/></svg><b>Clean Beauty Room</b>Natural beauty e-commerce, from catalogue to retail workflows</li>
-    <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 6M18 14a6.5 6.5 0 0 1 3.5 6"/></svg><b>Kith</b>Architecture review and migration planning for an Indian social platform</li>
-    <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H12l-5 4v-4H4zM8 9h8M8 12.5h5"/></svg><b>Brandora</b>Scoping and architecture for an AI brand assistant and sales MVP</li>
-    <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V9l8-6 8 6v12M4 21h16M9 21v-6h6v6M9 11h6"/></svg><b>AI Construction Monitoring</b>Site information turned into progress and reporting</li>
-  </ul>
+    </ul>
+    <ul class="also" data-rise>
+      <li><b>Clean Beauty Room</b><span>E-commerce</span><p>Natural beauty store, from product catalogue to online retail workflows</p></li>
+      <li><b>Kith</b><span>Engineering audit</span><p>Architecture review and migration planning for an Indian social platform</p></li>
+      <li><b>Brandora</b><span>AI product planning</span><p>Scoping, solution architecture and proposal for an AI brand assistant and sales MVP</p></li>
+      <li><b>AI Construction Monitoring</b><span>AI workflow design</span><p>Site information turned into progress visibility, reporting and monitoring</p></li>
+    </ul>
+  </div>
 </section>
 
 <section class="tint" id="experience">
   <div class="wrap band split">
-    <h2 data-rise>Experience</h2>
+    <h2 data-rise>Experience. <span>In software and AI since 2022, now in Dubai.</span></h2>
     <div class="jobs" data-rise>
       <details open id="irisstar">
         <summary><span class="when">Oct 2026 to now</span><span class="job"><b>Senior Artificial Intelligence Engineer</b><span>Irisstar Technologies, Dubai, UAE</span></span><i class="plus" aria-hidden="true"></i></summary>
@@ -305,140 +316,92 @@
 </section>
 
 <section class="wrap band" id="skills">
-  <div class="head" data-rise>
-    <h2>Skills</h2>
-    <p>The tools and methods I use to design, build, secure and run AI systems.</p>
+  <h2 data-rise>Skills. <span>The tools and methods I use to design, build, secure and run AI systems.</span></h2>
+  <div class="stackbox" data-rise>
+    <div class="pick" role="group" aria-label="Highlight tools by area"><button type="button" data-pick="all" aria-pressed="true">All tools</button><button type="button" data-pick="ai" aria-pressed="false">AI models</button><button type="button" data-pick="voice" aria-pressed="false">Voice</button><button type="button" data-pick="back" aria-pressed="false">Backend</button><button type="button" data-pick="data" aria-pressed="false">Frontend and data</button><button type="button" data-pick="cloud" aria-pressed="false">Cloud and DevOps</button></div>
+    <ul class="tools">
+      <li data-set="ai"><img src="img/logos/openai.svg" width="36" height="36" alt="" loading="lazy">OpenAI</li>
+      <li data-set="ai"><img src="img/logos/claude.svg" width="36" height="36" alt="" loading="lazy">Claude</li>
+      <li data-set="ai"><img src="img/logos/azure.svg" width="36" height="36" alt="" loading="lazy">Azure AI</li>
+      <li data-set="voice"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/></svg>Vapi</li>
+      <li data-set="voice"><img src="img/logos/twilio.svg" width="36" height="36" alt="" loading="lazy">Twilio</li>
+      <li data-set="voice"><img src="img/logos/deepgram.svg" width="36" height="36" alt="" loading="lazy">Deepgram</li>
+      <li data-set="voice"><img src="img/logos/elevenlabs.svg" width="36" height="36" alt="" loading="lazy">ElevenLabs</li>
+      <li data-set="back"><img src="img/logos/python.svg" width="36" height="36" alt="" loading="lazy">Python</li>
+      <li data-set="back"><img src="img/logos/fastapi.svg" width="36" height="36" alt="" loading="lazy">FastAPI</li>
+      <li data-set="back"><img src="img/logos/flask.svg" width="36" height="36" alt="" loading="lazy">Flask</li>
+      <li data-set="back"><img src="img/logos/java.svg" width="36" height="36" alt="" loading="lazy">Java</li>
+      <li data-set="back"><img src="img/logos/javascript.svg" width="36" height="36" alt="" loading="lazy">JavaScript</li>
+      <li data-set="back"><img src="img/logos/nodejs.svg" width="36" height="36" alt="" loading="lazy">Node.js</li>
+      <li data-set="data"><img src="img/logos/react.svg" width="36" height="36" alt="" loading="lazy">React</li>
+      <li data-set="data"><img src="img/logos/postgresql.svg" width="36" height="36" alt="" loading="lazy">PostgreSQL</li>
+      <li data-set="data"><img src="img/logos/mysql.svg" width="36" height="36" alt="" loading="lazy">MySQL</li>
+      <li data-set="data"><img src="img/logos/mongodb.svg" width="36" height="36" alt="" loading="lazy">MongoDB</li>
+      <li data-set="data"><img src="img/logos/redis.svg" width="36" height="36" alt="" loading="lazy">Redis</li>
+      <li data-set="cloud"><img src="img/logos/googlecloud.svg" width="36" height="36" alt="" loading="lazy">Google Cloud</li>
+      <li data-set="cloud"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l7 7-7 7M12 5l7 7-7 7"/></svg>Cloud Run</li>
+      <li data-set="cloud"><img src="img/logos/aws.svg" width="36" height="36" alt="" loading="lazy">AWS</li>
+      <li data-set="cloud"><img src="img/logos/azure.svg" width="36" height="36" alt="" loading="lazy">Azure</li>
+      <li data-set="cloud"><img src="img/logos/docker.svg" width="36" height="36" alt="" loading="lazy">Docker</li>
+      <li data-set="cloud"><img src="img/logos/kubernetes.svg" width="36" height="36" alt="" loading="lazy">Kubernetes</li>
+      <li data-set="cloud"><img src="img/logos/terraform.svg" width="36" height="36" alt="" loading="lazy">Terraform</li>
+      <li data-set="cloud"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg>Cloud<wbr>Formation</li>
+      <li data-set="cloud"><img src="img/logos/git.svg" width="36" height="36" alt="" loading="lazy">Git</li>
+      <li data-set="cloud"><img src="img/logos/github.svg" width="36" height="36" alt="" loading="lazy">GitHub</li>
+      <li data-set="cloud"><img src="img/logos/githubactions.svg" width="36" height="36" alt="" loading="lazy">GitHub Actions</li>
+      <li data-set="cloud"><img src="img/logos/jenkins.svg" width="36" height="36" alt="" loading="lazy">Jenkins</li>
+      <li data-set="cloud"><img src="img/logos/linux.svg" width="36" height="36" alt="" loading="lazy">Linux</li>
+      <li data-set="cloud"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12.5h4l3-8 5 15 3-7h4"/></svg>Zabbix</li>
+    </ul>
   </div>
-  <div class="grid">
-    <article class="skill w6" data-rise>
-      <h3>LLMs and generative AI</h3>
-      <ul class="tiles n3">
-        <li><img src="img/logos/openai.svg" width="36" height="36" alt="" loading="lazy">OpenAI</li>
-        <li><img src="img/logos/claude.svg" width="36" height="36" alt="" loading="lazy">Claude</li>
-        <li><img src="img/logos/azure.svg" width="36" height="36" alt="" loading="lazy">Azure AI</li>
-      </ul>
-      <ul class="chips"><li>Azure OpenAI</li><li>Prompt engineering</li><li>Context engineering</li><li>Structured outputs</li><li>Model evaluation</li><li>Error analysis</li><li>LLM application development</li></ul>
-    </article>
-    <article class="skill w6" data-rise>
-      <h3>Voice and conversational AI</h3>
-      <ul class="tiles n4">
-        <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/></svg>Vapi</li>
-        <li><img src="img/logos/twilio.svg" width="36" height="36" alt="" loading="lazy">Twilio</li>
-        <li><img src="img/logos/deepgram.svg" width="36" height="36" alt="" loading="lazy">Deepgram</li>
-        <li><img src="img/logos/elevenlabs.svg" width="36" height="36" alt="" loading="lazy">ElevenLabs</li>
-      </ul>
-      <ul class="chips"><li>Speech to text</li><li>Text to speech</li><li>WebSocket audio streaming</li><li>Call routing</li><li>Lead qualification</li><li>Appointment booking</li><li>Call summaries</li></ul>
-    </article>
-    <article class="skill w4" data-rise>
-      <h3>AI agents and orchestration</h3>
-      <svg class="art" viewBox="0 0 340 170" role="img" aria-label="A request is routed to several agents, then checked by a person before it goes through">
-        <path class="wire" d="M62 85H84M136 85C156 85 154 35 174 35M136 85H174M136 85C156 85 154 135 174 135M226 35C250 35 246 85 266 85M226 135C250 135 246 85 266 85"/>
-        <path class="wire hot" pathLength="1" d="M62 85H84M136 85H174M226 85H266"/>
-        <g class="node"><rect x="10" y="67" width="52" height="36" rx="10"/><rect x="174" y="17" width="52" height="36" rx="10"/><rect x="174" y="67" width="52" height="36" rx="10"/><rect x="174" y="117" width="52" height="36" rx="10"/></g>
-        <circle class="solid" cx="110" cy="85" r="26"/><circle class="solid" cx="296" cy="85" r="28"/>
-        <path class="ink" d="M22 80h28M22 89h18"/><path class="mark" d="M101 85h16M111 78l7 7-7 7M285 86l8 8 14-16"/>
-        <g class="eyes"><circle cx="192" cy="35" r="3.5"/><circle cx="208" cy="35" r="3.5"/><circle cx="192" cy="85" r="3.5"/><circle cx="208" cy="85" r="3.5"/><circle cx="192" cy="135" r="3.5"/><circle cx="208" cy="135" r="3.5"/></g>
-        <g class="tag"><text x="110" y="134">Route</text><text x="296" y="136">Approve</text></g>
-      </svg>
-      <ul class="chips"><li>Multi-agent systems</li><li>Tool and function calling</li><li>Workflow orchestration</li><li>Task routing</li><li>Decision support</li><li>Human-in-the-loop approvals</li><li>Process automation</li></ul>
-    </article>
-    <article class="skill w4" data-rise>
-      <h3>RAG and documents</h3>
-      <svg class="art" viewBox="0 0 340 170" role="img" aria-label="Documents become embeddings, the closest matches are found, and an answer is written from them">
-        <g class="node"><rect x="30" y="30" width="58" height="74" rx="8"/><rect x="18" y="42" width="58" height="74" rx="8"/></g>
-        <path class="ink" d="M29 60h36M29 71h36M29 82h24M29 93h30"/>
-        <path class="wire hot" pathLength="1" d="M94 76H124M232 76H258"/>
-        <g class="dots"><circle cx="138" cy="36" r="3"/><circle cx="141" cy="51" r="3"/><circle cx="138" cy="67" r="3"/><circle cx="136" cy="81" r="3"/><circle cx="139" cy="98" r="3"/><circle cx="136" cy="110" r="3"/><circle cx="151" cy="38" r="3"/><circle cx="154" cy="48" r="3"/><circle cx="156" cy="69" r="3"/><circle cx="154" cy="82" r="3"/><circle cx="151" cy="93" r="3"/><circle cx="153" cy="108" r="3"/><circle cx="166" cy="34" r="3"/><circle cx="165" cy="51" r="3"/><circle cx="168" cy="68" r="3"/><circle class="near" cx="168" cy="82" r="4.5"/><circle cx="168" cy="97" r="3"/><circle cx="168" cy="110" r="3"/><circle cx="186" cy="39" r="3"/><circle cx="185" cy="52" r="3"/><circle class="near" cx="182" cy="64" r="4.5"/><circle class="near" cx="182" cy="78" r="4.5"/><circle cx="185" cy="95" r="3"/><circle cx="185" cy="110" r="3"/><circle cx="201" cy="38" r="3"/><circle cx="195" cy="49" r="3"/><circle class="near" cx="200" cy="66" r="4.5"/><circle cx="201" cy="80" r="3"/><circle cx="195" cy="97" r="3"/><circle cx="200" cy="110" r="3"/><circle cx="211" cy="35" r="3"/><circle cx="216" cy="53" r="3"/><circle cx="211" cy="64" r="3"/><circle cx="211" cy="78" r="3"/><circle cx="215" cy="94" r="3"/><circle cx="213" cy="111" r="3"/></g>
-        <rect class="solid" x="264" y="44" width="62" height="64" rx="12"/><path class="mark" d="M277 63h36M277 76h36M277 89h20"/>
-        <g class="tag"><text x="50" y="146">Documents</text><text x="176" y="146">Embeddings</text><text x="295" y="146">Answer</text></g>
-      </svg>
-      <ul class="chips"><li>Embeddings</li><li>Vector databases</li><li>Vector search</li><li>Semantic retrieval</li><li>Document ingestion</li><li>Knowledge extraction</li><li>Information extraction</li><li>Classification</li><li>Validation</li></ul>
-    </article>
-    <article class="skill w4" data-rise>
-      <h3>Architecture and security</h3>
-      <svg class="art" viewBox="0 0 340 170" role="img" aria-label="Separate tenants pass through access control to shared services, with everything written to an audit log">
-        <path class="wire hot" pathLength="1" d="M64 40V56M170 40V56M276 40V56M170 88V100"/>
-        <g class="node"><rect x="18" y="12" width="92" height="28" rx="9"/><rect x="124" y="12" width="92" height="28" rx="9"/><rect x="230" y="12" width="92" height="28" rx="9"/><rect x="18" y="100" width="304" height="26" rx="9"/><rect x="18" y="132" width="304" height="26" rx="9"/></g>
-        <rect class="solid" x="18" y="56" width="304" height="32" rx="10"/>
-        <path class="mark thin" d="M99 70v-3a4.5 4.5 0 0 1 9 0v3M96 70h15v10H96z"/>
-        <g class="tag"><text x="64" y="31">Tenant A</text><text x="170" y="31">Tenant B</text><text x="276" y="31">Tenant C</text><text x="177" y="77" class="on">Access control</text><text x="170" y="118">Services</text><text x="170" y="150">Audit log</text></g>
-      </svg>
-      <ul class="chips"><li>Solution architecture</li><li>RBAC</li><li>Multi-tenant systems</li><li>API security</li><li>CORS and CSP</li><li>Security headers</li><li>Audit logging</li><li>Incident triage</li><li>Root-cause analysis</li><li>Testing</li></ul>
-    </article>
-    <article class="skill w6" data-rise>
-      <h3>Backend and integration</h3>
-      <ul class="tiles n6">
-        <li><img src="img/logos/python.svg" width="36" height="36" alt="" loading="lazy">Python</li>
-        <li><img src="img/logos/fastapi.svg" width="36" height="36" alt="" loading="lazy">FastAPI</li>
-        <li><img src="img/logos/flask.svg" width="36" height="36" alt="" loading="lazy">Flask</li>
-        <li><img src="img/logos/java.svg" width="36" height="36" alt="" loading="lazy">Java</li>
-        <li><img src="img/logos/javascript.svg" width="36" height="36" alt="" loading="lazy">JavaScript</li>
-        <li><img src="img/logos/nodejs.svg" width="36" height="36" alt="" loading="lazy">Node.js</li>
-      </ul>
-      <ul class="chips"><li>REST APIs</li><li>WebSockets</li><li>Webhooks</li><li>Event-driven services</li><li>CRM integrations</li><li>Authentication</li><li>Session management</li></ul>
-    </article>
-    <article class="skill w6" data-rise>
-      <h3>Frontend and data</h3>
-      <ul class="tiles n5">
-        <li><img src="img/logos/react.svg" width="36" height="36" alt="" loading="lazy">React</li>
-        <li><img src="img/logos/postgresql.svg" width="36" height="36" alt="" loading="lazy">PostgreSQL</li>
-        <li><img src="img/logos/mysql.svg" width="36" height="36" alt="" loading="lazy">MySQL</li>
-        <li><img src="img/logos/mongodb.svg" width="36" height="36" alt="" loading="lazy">MongoDB</li>
-        <li><img src="img/logos/redis.svg" width="36" height="36" alt="" loading="lazy">Redis</li>
-      </ul>
-      <ul class="chips"><li>SQL</li><li>Data extraction</li><li>Data pipelines</li><li>Analytics</li><li>Dashboards</li><li>Reporting</li><li>Structured records</li></ul>
-    </article>
-    <article class="skill w12 blue" data-rise>
-      <h3>Cloud, DevOps and infrastructure</h3>
-      <ul class="tiles n7">
-        <li><img src="img/logos/googlecloud.svg" width="36" height="36" alt="" loading="lazy">Google Cloud</li>
-        <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l7 7-7 7M12 5l7 7-7 7"/></svg>Cloud Run</li>
-        <li><img src="img/logos/aws.svg" width="36" height="36" alt="" loading="lazy">AWS</li>
-        <li><img src="img/logos/azure.svg" width="36" height="36" alt="" loading="lazy">Azure</li>
-        <li><img src="img/logos/docker.svg" width="36" height="36" alt="" loading="lazy">Docker</li>
-        <li><img src="img/logos/kubernetes.svg" width="36" height="36" alt="" loading="lazy">Kubernetes</li>
-        <li><img src="img/logos/linux.svg" width="36" height="36" alt="" loading="lazy">Linux</li>
-        <li><img src="img/logos/git.svg" width="36" height="36" alt="" loading="lazy">Git</li>
-        <li><img src="img/logos/github.svg" width="36" height="36" alt="" loading="lazy">GitHub</li>
-        <li><img src="img/logos/githubactions.svg" width="36" height="36" alt="" loading="lazy">GitHub Actions</li>
-        <li><img src="img/logos/jenkins.svg" width="36" height="36" alt="" loading="lazy">Jenkins</li>
-        <li><img src="img/logos/terraform.svg" width="36" height="36" alt="" loading="lazy">Terraform</li>
-        <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span>Cloud<wbr>Formation</span></li>
-        <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12.5h4l3-8 5 15 3-7h4"/></svg>Zabbix</li>
-      </ul>
-      <ul class="chips"><li>CI/CD</li><li>Deployment validation</li><li>Monitoring</li><li>System health checks</li></ul>
-    </article>
+  <div class="methods" data-rise>
+    <div><h3>LLM engineering</h3><ul><li>LLM application development</li><li>Azure OpenAI</li><li>Prompt engineering</li><li>Context engineering</li><li>Structured outputs</li><li>Model evaluation</li><li>Error analysis</li></ul></div>
+    <div><h3>AI agents</h3><ul><li>Multi-agent systems</li><li>Tool and function calling</li><li>Workflow orchestration</li><li>Task routing</li><li>Decision support</li><li>Human-in-the-loop approvals</li><li>Process automation</li></ul></div>
+    <div><h3>RAG and documents</h3><ul><li>Embeddings</li><li>Vector databases and search</li><li>Semantic retrieval</li><li>Document ingestion</li><li>Knowledge extraction</li><li>Information extraction</li><li>Classification and validation</li></ul></div>
+    <div><h3>Voice and conversation</h3><ul><li>Speech to text</li><li>Text to speech</li><li>WebSocket audio streaming</li><li>Call routing</li><li>Lead qualification</li><li>Appointment booking</li><li>Call summaries</li></ul></div>
+    <div><h3>Backend and integration</h3><ul><li>REST APIs</li><li>WebSockets and webhooks</li><li>Event-driven services</li><li>Third-party integrations</li><li>CRM integrations</li><li>Authentication</li><li>Session management</li></ul></div>
+    <div><h3>Data</h3><ul><li>SQL</li><li>Data extraction</li><li>Data pipelines</li><li>Structured records</li><li>Analytics</li><li>Dashboards</li><li>Reporting</li></ul></div>
+    <div><h3>Architecture and security</h3><ul><li>Solution architecture</li><li>Multi-tenant systems</li><li>Role-based access control</li><li>API security</li><li>CORS, CSP and security headers</li><li>Audit logging</li><li>Testing</li></ul></div>
+    <div><h3>Cloud and operations</h3><ul><li>CI/CD</li><li>Deployment validation</li><li>Monitoring</li><li>System health checks</li><li>Incident triage</li><li>Troubleshooting</li><li>Root-cause analysis</li></ul></div>
   </div>
 </section>
 
 <section class="tint" id="education">
-  <div class="wrap band split">
-    <h2 data-rise>Education</h2>
-    <dl class="edu" data-rise>
-      <div class="deg"><dt>B.Tech, Computer Science &amp; Engineering</dt><dd>Sharnbasva University, Kalaburagi, 2018 to 2022</dd></div>
-      <div><dt><img src="img/logos/aws.svg" width="26" height="26" alt="" loading="lazy">AWS</dt><dd>Academy Graduate, Cloud Foundations; Cloud Practitioner Essentials; Foundations / Essentials of Prompt Engineering</dd></div>
-      <div><dt><img src="img/logos/microsoft.svg" width="26" height="26" alt="" loading="lazy">Microsoft</dt><dd>Foundry, Generative AI Fundamentals; Azure AI learning modules</dd></div>
-      <div><dt><img src="img/logos/google.svg" width="26" height="26" alt="" loading="lazy">Google</dt><dd>Introduction to Generative AI; Responsible AI</dd></div>
-      <div><dt><img src="img/logos/ibm.svg" width="26" height="26" alt="" loading="lazy">IBM</dt><dd>Data Analysis Using Python; Deep Learning Essentials; Python for Data Science; Monitoring, Logging and Alerting</dd></div>
-      <div><dt><img src="img/logos/cisco.svg" width="26" height="26" alt="" loading="lazy">Cisco</dt><dd>Networking Basics</dd></div>
-      <div><dt><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h10M8 3v2M11 5c-1 4-4 7-8 8.5M5 8c1.5 2.5 4 4.5 7 5.5M11.5 21l4.5-11 4.5 11M13 17.5h6"/></svg>Languages</dt><dd>Hindi (native or bilingual), English and Urdu (full professional), Kannada (limited working)</dd></div>
-    </dl>
+  <div class="wrap band">
+    <h2 data-rise>Education. <span>A computer science degree, and courses from AWS, Microsoft, Google, IBM and Cisco.</span></h2>
+    <ul class="certs" data-rise>
+      <li class="deg"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Sharnbasva University, Kalaburagi</p><p>2018 to 2022</p></li>
+      <li><img src="img/logos/aws.svg" width="32" height="32" alt="" loading="lazy"><h3>AWS</h3><ul><li>Academy Graduate, Cloud Foundations</li><li>Cloud Practitioner Essentials</li><li>Foundations / Essentials of Prompt Engineering</li></ul></li>
+      <li><img src="img/logos/microsoft.svg" width="32" height="32" alt="" loading="lazy"><h3>Microsoft</h3><ul><li>Foundry, Generative AI Fundamentals</li><li>Azure AI learning modules</li></ul></li>
+      <li><img src="img/logos/google.svg" width="32" height="32" alt="" loading="lazy"><h3>Google</h3><ul><li>Introduction to Generative AI</li><li>Responsible AI</li></ul></li>
+      <li><img src="img/logos/ibm.svg" width="32" height="32" alt="" loading="lazy"><h3>IBM</h3><ul><li>Data Analysis Using Python</li><li>Deep Learning Essentials</li><li>Python for Data Science</li><li>Monitoring, Logging and Alerting</li></ul></li>
+      <li><img src="img/logos/cisco.svg" width="32" height="32" alt="" loading="lazy"><h3>Cisco</h3><ul><li>Networking Basics</li></ul></li>
+    </ul>
+    <dl class="langs" data-rise><div><dt>Hindi</dt><dd>Native or bilingual</dd></div><div><dt>English</dt><dd>Full professional</dd></div><div><dt>Urdu</dt><dd>Full professional</dd></div><div><dt>Kannada</dt><dd>Limited working</dd></div></dl>
   </div>
 </section>
 </main>
 
-<footer class="wrap" id="contact">
-  <div class="end" data-rise>
-    <h2>Get in touch</h2>
-    <p>For AI engineering roles and projects, email or call me directly.</p>
-    <p class="mail"><a href="mailto:md.sohail.8618@gmail.com" id="email">md.sohail.8618<wbr>@gmail.com</a></p>
-    <p class="actions"><button type="button" class="btn light" id="copy">Copy email</button><a class="btn line" href="tel:+971505727769">+971 50 572 7769</a></p>
-    <ul>
-      <li><a href="https://www.linkedin.com/in/mohammed-sohail-000254201">LinkedIn</a></li>
-      <li><a href="https://github.com/mohammedsohail7790">GitHub</a></li>
-      <li><a href="Mohammed_Sohail_CV.pdf" download>Download CV</a></li>
-      <li>Dubai, UAE</li>
-    </ul>
+<footer class="night" id="contact">
+  <div class="wrap">
+    <div class="reach" data-rise>
+      <div>
+        <h2>Get in touch. <span>For AI engineering roles and projects, email or call me directly.</span></h2>
+        <p class="actions"><a class="btn light" href="mailto:md.sohail.8618@gmail.com">Email me</a><a class="btn line cv" href="Mohammed_Sohail_CV.pdf" download>Download CV</a></p>
+      </div>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:md.sohail.8618@gmail.com" id="email">md.sohail.8618<wbr>@gmail.com</a><button type="button" id="copy">Copy</button></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+971505727769">+971 50 572 7769</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mohammed-sohail-000254201">mohammed-sohail</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/mohammedsohail7790">mohammedsohail7790</a></dd></div>
+      </dl>
+    </div>
+    <div class="map">
+      <div class="who"><b>Mohammed Sohail</b><p>Senior AI Engineer<br>Dubai, United Arab Emirates</p></div>
+      <div><h3>Services</h3><ul><li><a href="#ai-voice-agents">AI voice agents</a></li><li><a href="#workflow-automation">Workflow automation</a></li><li><a href="#document-intelligence">Document intelligence</a></li><li><a href="#enterprise-platforms">Enterprise platforms</a></li><li><a href="#ai-integration-and-apis">AI integration and APIs</a></li><li><a href="#cloud-and-security">Cloud and security</a></li></ul></div>
+      <div><h3>Work</h3><ul><li><a href="#tour">Hospital Management System</a></li><li><a href="#calliq">Call IQ</a></li><li><a href="#klaros">Klaros AI</a></li><li><a href="#aviation">Aviation Tele Triage</a></li><li><a href="#halla">Halla AI</a></li><li><a href="#gco">GCO</a></li><li><a href="#medluxe">Medluxe Travel</a></li></ul></div>
+      <div><h3>Profile</h3><ul><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a class="cv" href="Mohammed_Sohail_CV.pdf" download>CV (PDF)</a></li></ul></div>
+    </div>
   </div>
 </footer>
 <script src="js/main.js"></script>

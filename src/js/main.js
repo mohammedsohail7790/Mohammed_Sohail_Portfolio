@@ -32,7 +32,7 @@ if (!calm.matches) {
       seen.unobserve(target);
     }
   }, { rootMargin: '0px 0px -8% 0px' });
-  for (const el of document.querySelectorAll('[data-rise], .half')) {
+  for (const el of document.querySelectorAll('[data-rise], .proj')) {
     if (el.getBoundingClientRect().top < innerHeight) continue;
     if (el.matches('[data-rise]')) el.classList.add('below', 'rise');
     seen.observe(el);
@@ -47,7 +47,7 @@ if (!calm.matches) {
     if (target?.matches('details')) target.open = true;
     target?.closest('.below')?.classList.remove('below', 'rise');
   };
-  for (const a of document.querySelectorAll('.offer a')) a.addEventListener('click', () => show(a.hash));
+  for (const a of document.querySelectorAll('.cell .go, .map a')) a.addEventListener('click', () => show(a.hash));
   show(location.hash);
 }
 
@@ -95,6 +95,15 @@ if (!calm.matches) {
   document.fonts.ready.then(movePill);
 }
 
+// Tool areas: the chosen one keeps its colour, the rest step back.
+{
+  const buttons = [...document.querySelectorAll('[data-pick]')], tools = [...document.querySelectorAll('[data-set]')];
+  for (const button of buttons) button.addEventListener('click', () => {
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
+    for (const t of tools) t.classList.toggle('off', button.dataset.pick !== 'all' && t.dataset.set !== button.dataset.pick);
+  });
+}
+
 // Copy the email address.
 {
   const button = document.getElementById('copy');
@@ -102,6 +111,6 @@ if (!calm.matches) {
   button.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(email); button.textContent = 'Copied'; }
     catch { button.textContent = 'Select to copy'; }
-    setTimeout(() => { button.textContent = 'Copy email'; }, 2500);
+    setTimeout(() => { button.textContent = 'Copy'; }, 2500);
   });
 }
