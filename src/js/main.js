@@ -21,14 +21,14 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
   for (const a of links) spy.observe(document.querySelector(a.hash));
 }
 
-// Sections rise, and the two drawings draw themselves, the first time they are reached.
+// Sections rise, logos pop in and drawings draw themselves, the first time they are reached.
 // Only what starts below the screen is hidden, so nothing visible ever blinks out.
 if (!calm.matches) {
   const seen = new IntersectionObserver(entries => {
     for (const { target, isIntersecting, boundingClientRect } of entries) {
       if (!isIntersecting && boundingClientRect.top > 0) continue;
       target.classList.remove('below');
-      if (target.matches('.half')) target.classList.add('fly');
+      target.classList.add('fly');
       seen.unobserve(target);
     }
   }, { rootMargin: '0px 0px -8% 0px' });

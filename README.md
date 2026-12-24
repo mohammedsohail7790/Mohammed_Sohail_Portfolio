@@ -23,9 +23,11 @@ npx serve dist
 | --- | --- |
 | Text, projects, jobs, links | `src/index.html` |
 | Colours (the `:root` block) and layout | `src/css/style.css` |
-| The example call beside the portrait | `.chat` in `src/index.html` |
+| Tool logos in Skills | `src/img/logos/` |
 | The CV behind the Download CV buttons | `src/Mohammed_Sohail_CV.pdf` (keep the file name) |
 | Portrait, product screens and link-preview image | `src/img/` |
 | Security headers and caching | `vercel.json` |
 
 The typeface is [Geist](https://github.com/vercel/geist-font), used under the SIL Open Font License (`src/fonts/OFL.txt`).
+
+Tool logos come from [Devicon](https://devicon.dev) (MIT) and [Simple Icons](https://simpleicons.org) (CC0). They are trademarks of their owners, shown to name the tools.
