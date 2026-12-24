@@ -283,14 +283,14 @@ footer { padding-block: 104px 24px; }
   nav { display: none; }
   #open { display: block; }
 
-  .hero { display: flex; flex-direction: column; align-items: stretch; gap: 36px; padding-block: 0 36px; }
-  .scene { order: -1; height: 278px; }
+  .hero { display: flex; flex-direction: column; align-items: stretch; gap: 30px; padding-block: 0 36px; }
+  .scene { order: -1; height: 262px; }
   .panel { inset: 24px 0 0; border-radius: 22px; }
-  .me { width: 230px; border-radius: 0 0 22px; }
+  .me { width: 216px; border-radius: 0 0 22px; }
   .chat { left: 10px; bottom: -14px; width: min(176px, 100% - 166px); }
   .role { font-size: 17px; margin-bottom: 8px; }
   h1 { font-size: clamp(42px, 12.4vw, 60px); }
-  .lead { font-size: 18px; margin: 14px 0 22px; }
+  .lead { font-size: 18px; margin: 12px 0 18px; }
   .hero .btn { flex: 1; padding: 0 12px; }
 
   .facts { gap: 18px 24px; padding-block: 22px; }
@@ -350,6 +350,9 @@ footer { padding-block: 104px 24px; }
   .end .btn { flex: 1 0 auto; padding: 0 16px; }
 }
 
+@media (max-width: 379px) {
+  .chat p:nth-child(4) { display: none; }
+}
 @media (max-width: 350px) {
   .chat { display: none; }
 }
