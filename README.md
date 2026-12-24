@@ -24,10 +24,13 @@ npx serve dist
 | Text, projects, jobs, links | `src/index.html` |
 | Colours (the `:root` block) and layout | `src/css/style.css` |
 | Tool logos | `src/img/logos/` |
+| Desert scenes behind the product screens | `src/img/scene/` |
 | The CV behind the Download CV buttons | `src/Mohammed_Sohail_CV.pdf` (keep the file name) |
 | Portrait, product screens and link-preview image (`share.png`) | `src/img/` |
 | Security headers and caching | `vercel.json` |
 
-The typeface is [Geist](https://github.com/vercel/geist-font), used under the SIL Open Font License (`src/fonts/OFL.txt`).
+The design matches the [GitHub profile](https://github.com/mohammedsohail7790/mohammedsohail7790). The desert scenes are rendered with that repository’s `scripts/profile/dune.cjs`, at sizes made for this site.
+
+The typeface is [Inter](https://rsms.me/inter/), used under the SIL Open Font License (`src/fonts/OFL.txt`). Interface icons come from [Lucide](https://lucide.dev) (ISC).
 
 Tool logos come from [Devicon](https://devicon.dev) (MIT) and [Simple Icons](https://simpleicons.org) (CC0). They are trademarks of their owners, shown to name the tools.
